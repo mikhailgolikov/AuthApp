@@ -1,0 +1,6 @@
+@AuthorizationApplication_HostAddress = http://localhost:5073
+
+GET {{AuthorizationApplication_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
